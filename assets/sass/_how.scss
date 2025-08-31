@@ -1,0 +1,110 @@
+
+.how {
+    width: 70%;
+    margin: 0 auto;
+    padding: 80px 0;
+    .title5 {
+        margin-bottom: 48px;
+        h1 {
+            font-weight: 600;
+            font-size: 38px;
+            line-height: 1.2;
+            text-transform: capitalize;
+            color: #fff;
+        }
+        h2 {
+            font-weight: 400;
+            font-size: 22px;
+            line-height: 1.6;
+            text-transform: capitalize;
+            color: #fff;
+        }
+        }
+    }
+    .all {
+        display: flex;
+        gap: 30px;
+        .one {
+            width: 330px;
+            height: 469px;
+            background-color: #3b3b3b;
+            border-radius: 20px;
+            .img-one {
+                padding: 30px 30px 20px;
+            }
+            .text-one {
+                padding: 20px 30px 30px;
+                h4 {
+                    font-weight: 600;
+                    font-size: 22px;
+                    line-height: 1.4;
+                    text-transform: capitalize;
+                    text-align: center;
+                    color: #fff;
+                }
+                p {
+                    font-weight: 400;
+                    font-size: 16px;
+                    line-height: 1.4;
+                    text-align: center;
+                    color: #fff;
+                }
+            }
+        }
+    }
+
+        @media (max-width: 834px) {
+            .how {
+                width: 87%;
+                .all {
+                    .one {
+                        width: 310px;
+                        height: 420px;
+                        padding: 0;
+                        .img-one, .text-one {
+                            padding: 5;
+                            // img {
+                            //     width: 160px;
+                            //     height: 160px;
+                            // }
+                        }
+                        h4 {
+                            font-size: 16px;
+                        }
+                        h2 {
+                            font-size: 12px;
+                        }
+                    }
+                }
+            }
+        }
+        @media (max-width: 375px) {
+            .how {
+                width: 87%;
+                .all {
+                    flex-direction: column;
+                    .one {
+                        display: flex;
+                        gap: 5px;
+                        height: 157px;
+                        width: 315px;
+                        .text-one {
+                            text-align: start;
+                            align-items: start;
+                            padding: 0;
+                            padding-top: 20px;
+                            h4 {
+                                font-size: 16px;
+                            }
+                            p {
+                                font-size: 12px;
+                            }
+                        }
+                        .img-one {
+                            padding: 0;
+                            padding-top: 20px;
+                        }
+                    }
+                }
+            }
+        }

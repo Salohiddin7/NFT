@@ -1,0 +1,97 @@
+.collection {
+    padding-bottom: 80px;
+    .title {
+        width: 70%;
+        margin: 0 auto;
+        margin-top: 180px;
+        margin-bottom: 60px;
+        h1 {
+            font-weight: 600;
+            font-size: 38px;
+            line-height: 1.2;
+            text-transform: capitalize;
+            color: #fff;
+        }
+        h2 {
+            font-weight: 400;
+            font-size: 22px;
+            line-height: 1.6;
+            text-transform: capitalize;
+            color: #fff;
+        }
+    }
+    .boxs {
+        width: 70%;
+        margin: 0 auto;
+        display: flex;
+        gap: 30px;
+        .box {
+            .box-bottom {
+                display: flex;
+                gap: 15px;
+                margin-top: 15px;
+            } 
+        }
+        .box-bottom-none {
+            display: flex;
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .span-none {
+            width: 100px;
+            height: 100px;
+            background: #a259ff;
+            border-radius: 20px;
+            padding: 32px 15px;
+            span {
+                font-family: "Space Mono", sans-serif;
+                font-weight: 700;
+                font-size: 22px;
+                line-height: 1.6;
+                text-transform: capitalize;
+                text-align: center;
+                color: #fff;
+            }
+        }
+    }
+}
+
+@media (max-width: 834px) {
+    .collection {
+        .title {
+            width: 90%;
+            margin-top: 7   0px;
+            h1 {
+                font-size: 38px;
+            }
+            h2 {
+                font-size: 16px;
+            }
+        }
+       .boxs {
+        width: 88%;
+        gap: 0;
+        justify-content: space-between;
+        .box-none {
+            display: none;
+        }
+        .box {
+            .box-top {
+                width: 330px;
+                height: 330px;
+                
+            }
+        }
+       }
+    }
+}
+
+@media (max-width: 375px) {
+    .collection {
+        border-bottom: 1px solid #a259ff;
+        .boxs {
+            flex-direction: column;
+            gap: 30px;
+        }
+    }
+}
